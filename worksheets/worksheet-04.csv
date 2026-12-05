@@ -1,0 +1,13 @@
+Slice or invalid input,Count,MAE or behaviour,Example error,Limit
+rain=0 dry,24,3.83172476646171,123,Small validation slice; descriptive only
+rain=1 rainy,6,3.3810056102713957,139,Small validation slice; descriptive only
+weekday<5,22,3.6724157759561846,123,Small validation slice; descriptive only
+weekday>=5,8,3.9317851232091714,138,Small validation slice; descriptive only
+low demand <= validation median,16,4.696560762873855,123,Small validation slice; descriptive only
+high demand > validation median,14,2.6501754179091246,148,Small validation slice; descriptive only
+baseline wins on individual validation rows,1,Baseline absolute error is lower on these rows,See validation_error_detail.csv,Aggregate model MAE is still lower; retain these exceptions in review
+model wins on individual validation rows,29,Selected model absolute error is no greater than baseline on these rows,See validation_error_detail.csv,Row-level wins do not replace aggregate MAE
+invalid weekday outside 0..6,1,Rejected,weekday=8,Input validation required
+"invalid rain outside {0,1}",1,Rejected,rain=2,Input validation required
+missing feature,1,Rejected,temp=None,Missing-value policy: reject
+non-numeric temperature,1,Rejected,temp='warm',Type validation required

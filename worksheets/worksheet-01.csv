@@ -1,0 +1,6 @@
+Feature,Definition,Available when predicting,Generation order,Leakage risk
+day,"Sequential day index (1..180); retained as chronology key, not used as predictor",Known by prediction time,Loop day counter; no random draw,Low if used only for ordering; could leak trend if treated as a predictive feature
+weekday,Day-of-week category using weekday = day mod 7 (0..6),Known by prediction time,Derived from day before weather/demand generation,Low; category encoding avoids false numeric distance
+temp,"Synthetic same-day temperature: 15 + 10*sin(day/28) + uniform(-2,2)",Assumed known at same-day prediction time in this exercise,1. temperature noise draw,Potential leakage if actual weather is only known after the prediction time
+rain,Synthetic same-day rain flag (1 if seeded random draw < 0.25 else 0),Assumed known at same-day prediction time in this exercise,2. rain random draw,Potential leakage if observed same-day rain is unavailable when decision is made
+demand,"Synthetic target: max(0, round(40 + 2*temp - 18*rain + 10*(weekday<5) + uniform(-8,8)))",Not available; this is what the model predicts,"3. demand noise draw, then target calculation",Direct target leakage if included as a feature; never use as predictor

@@ -1,0 +1,5 @@
+Window,Days,Purpose,Allowed fitting,Metric
+Train,Days 1-120,Fit model and preprocessing; calculate training-mean baseline,Fit all transformations and model only on train rows,Training fit only; no score used for final claim
+Validation,Days 121-150,"Compare baseline, linear and tree models; select one justified change",Transform with train-fitted steps; do not fit preprocessing here,Validation MAE
+Test,Days 151-180,One final held-out evaluation after model freeze,No fitting or tuning; score once after selection,"Test MAE, reported once"
+Why chronological,Ordered by day,Mimics future prediction from past observations,Never shuffle across time,"Random split can mix later patterns into training and earlier rows into validation/test, giving an optimistic and unrealistic estimate"

@@ -1,0 +1,1 @@
+Generated data check: 180 rows, columns day/weekday/temp/rain/demand. Compared to supplied bike_demand.csv: exact row/target match; maximum absolute numeric difference = 7.105e-15, below tolerance 1e-12. Source: starter brief; seed 42.

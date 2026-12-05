@@ -1,0 +1,21 @@
+File or URL,Purpose,Open or run steps,Version,Access checked
+README.md,"Project overview, setup, results, limitations",Open in text editor or GitHub,1.0,Local package checked
+student-workbook-completed.docx,Completed editable checkpoint notes,Open in Word or Google Docs,1.0,Local file verified
+src/generate_data.py,Reproducible synthetic data generator,python src/generate_data.py,1.0; seed 42,Generated 180 rows
+src/train_evaluate.py,"EDA, chronological evaluation, model selection and final test",python src/train_evaluate.py,1.0; seed 42,Run succeeded
+src/input_validation.py,Prediction input validation,Imported by tests and training example,1.0,5 tests passed
+data/bike_demand.csv,Generated synthetic dataset,Open with pandas or spreadsheet,seed 42,180 rows
+reports/validation_mae.csv,Model comparison on validation window,Open CSV,1.0,Metrics recorded
+reports/final_test_metrics.json,One-time held-out test result,Open JSON,1.0,Test result recorded
+reports/model_card.md,"Purpose, data, performance, limitations and failure conditions",Open Markdown,1.0,Reviewed
+worksheets/worksheet-01.csv through worksheet-06.csv,Completed checkpoint worksheets,Open in Excel/Calc,1.0,All six populated
+evidence-log.csv,Requirement and test evidence,Open CSV,1.0,8 evidence rows
+file-index.csv,Project artifact inventory,Open CSV,1.0,Artifact list
+presentation/bike_demand_5_slides.pptx,Five-slide project summary,Open in PowerPoint or Slides,1.0,5 slides created
+tests/test_input_validation.py,Input validation tests,python -m unittest discover -s tests -v,5 tests,5/5 passed
+sources/,Supplied starter inputs preserved for provenance,Open folder,originals,Present
+reports/project_brief.md,"Decision, prediction time, features and target",Open Markdown,1.0,Verified
+reports/model_card.md,"Model purpose, data, performance, limits and failure conditions",Open Markdown,1.0,Verified
+figures/eda_development.png,EDA plots for train and validation development window,Open PNG,1.0,Created
+reports/validation_error_detail.csv,"Validation row-level errors, including baseline wins",Open CSV,1.0,Created
+reports/prediction_example.json,Example prediction input and output,Open JSON,1.0,Created

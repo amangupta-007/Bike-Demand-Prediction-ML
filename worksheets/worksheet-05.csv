@@ -1,0 +1,2 @@
+Hypothesis,Single change,Validation result,Frozen choice,Final test result
+Treating weekday as a category avoids assuming weekday labels 0..6 have a linear numeric distance.,Change weekday encoding from numeric to one-hot; retain linear regression and same feature set.,Validation MAE 3.742; baseline 23.808,Freeze linear_weekday_onehot before opening test,Test MAE 3.461; test baseline MAE 16.960

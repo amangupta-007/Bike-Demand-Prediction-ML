@@ -1,0 +1,5 @@
+Run ID,Train fitted steps,Model,Validation MAE,Baseline MAE,Decision
+baseline_mean,training target mean,Mean baseline,23.808333333333326,23.808333333333326,Reference
+run_A,StandardScaler fitted on train,LinearRegression; weekday numeric,4.609597875235985,23.808333333333326,Beats baseline
+run_B,,DecisionTreeRegressor(max_depth=3),7.395555555555554,23.808333333333326,Beats baseline
+run_C,ColumnTransformer: weather scaler + weekday one-hot fitted on train,LinearRegression; weekday categorical,3.741580935223647,23.808333333333326,Selected

@@ -1,0 +1,8 @@
+{
+  "frozen_model": "linear_weekday_onehot",
+  "hypothesis": "Treating weekday as a category avoids assuming weekday labels 0..6 have a linear numeric distance.",
+  "single_change": "Change weekday encoding from numeric to one-hot; retain linear regression and same feature set.",
+  "validation_mae": 3.7415809352236478,
+  "baseline_validation_mae": 23.808333333333326,
+  "test_access_rule": "Model choice frozen using validation only before final test evaluation."
+}

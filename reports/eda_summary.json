@@ -1,0 +1,16 @@
+{
+  "dataset_label": "SYNTHETIC \u2014 generated data, not observed bike-share records",
+  "rows": 180,
+  "development_rows_profiled": 150,
+  "missing_values_development": 0,
+  "train_days": "1-120",
+  "validation_days": "121-150",
+  "test_days": "151-180 (held out until final evaluation)",
+  "train_demand_mean": 78.40833333333333,
+  "train_demand_std": 14.970276339115046,
+  "train_demand_min": 39,
+  "train_demand_max": 105,
+  "train_rain_rate": 0.31666666666666665,
+  "train_temp_mean": 18.385105271014655,
+  "validation_rows": 30
+}

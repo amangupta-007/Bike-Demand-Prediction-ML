@@ -1,0 +1,8 @@
+{
+  "python_note": "Use Python 3.10+ recommended",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scikit_learn": "1.9.1",
+  "random_seed": 42,
+  "data_label": "SYNTHETIC"
+}

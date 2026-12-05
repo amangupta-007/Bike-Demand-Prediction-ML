@@ -1,0 +1,7 @@
+Reproduction step,Seed or version,Command,Expected artifact,Tolerance
+Extract starter kit and preserve raw dataset,Starter kit supplied; seed 42,Unzip starter kit; keep original CSV unchanged,data/bike_demand.csv and src/generate_data.py,Exact CSV match after generation
+Generate synthetic data,Python random.Random(42),python src/generate_data.py,data/bike_demand.csv,180 rows; exact same generated values
+Install dependencies,See requirements.txt,python -m pip install -r requirements.txt,Installed Python packages,Record actual installed versions in reports/environment.json
+Train and evaluate,Seed 42; scikit-learn 1.8.0,python src/train_evaluate.py,"reports/*.json,csv; figures/eda_development.png",MAE stable within 1e-6 in same environment
+Run input validation tests,Python unittest,python -m unittest discover -s tests -v,All 5 input validation tests pass,5/5 pass
+Review deliverables,Project version 1.0,Open README.md and presentation/ slides,"Code, reports, worksheets, model card, slides",Fresh extracted run should reproduce within stated tolerance
